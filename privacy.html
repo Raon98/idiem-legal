@@ -1,0 +1,184 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0b0a14"><meta name="description" content="봉인 아래 지워진 기록을 따라 거대한 보스와 맞서는 액션 게임"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="alternate" hreflang="ko" href="https://raon98.github.io/idiem-legal/privacy.html"><link rel="alternate" hreflang="en" href="https://raon98.github.io/idiem-legal/privacy_en.html"><link rel="alternate" hreflang="ja" href="https://raon98.github.io/idiem-legal/privacy_ja.html"><link rel="alternate" hreflang="zh-Hant-TW" href="https://raon98.github.io/idiem-legal/privacy_zh_TW.html"><title>이디엠 개인정보처리방침</title><script>(function(){var d=document.documentElement,q=location.search.match(/theme=(light|dark)/),t=q?q[1]:null;try{t=t||localStorage.getItem('idiem-theme')}catch(e){}if(t==='light')d.setAttribute('data-theme','light');})();</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style>
+:root{color-scheme:dark;--bg:#0b0a14;--bg2:#141026;--card:rgba(21,17,36,.86);--ink:#efe8da;--muted:#b5adc8;--line:rgba(217,180,106,.20);--gold:#d9b46a;--gold2:#ffdb8c;--chip:rgba(217,180,106,.07);--th:rgba(217,180,106,.10);--glow:rgba(124,76,214,.22);--shadow:0 10px 40px rgba(0,0,0,.45)}
+html[data-theme=light]{color-scheme:light;--bg:#f5f1e8;--bg2:#ece5d6;--card:rgba(255,253,248,.94);--ink:#211c2c;--muted:#5d566d;--line:rgba(138,100,32,.24);--gold:#8a6420;--gold2:#7a5513;--chip:rgba(138,100,32,.06);--th:rgba(138,100,32,.09);--glow:rgba(124,76,214,.10);--shadow:0 8px 28px rgba(60,40,10,.10)}
+*{box-sizing:border-box}html,body{overflow-x:clip}html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);background:var(--bg);background-image:radial-gradient(1200px 600px at 15% -10%,var(--glow),transparent 60%),radial-gradient(900px 500px at 100% 0%,rgba(217,180,106,.08),transparent 60%);background-attachment:fixed;font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Hiragino Sans','PingFang TC','Noto Sans KR','Noto Sans JP','Noto Sans TC',sans-serif;line-height:1.8;font-size:16.5px;word-break:keep-all;overflow-wrap:anywhere}
+:lang(ja) body,:lang(zh-Hant-TW) body{word-break:normal}
+.serif,h1,h2,.brand,.hero h1,.cards b{font-family:'Noto Serif KR','Noto Serif JP','Noto Serif TC','Apple SD Gothic Neo',serif}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) .cards b{font-family:'Noto Serif JP','Hiragino Mincho ProN',serif}
+:lang(zh-Hant-TW) h1,:lang(zh-Hant-TW) h2,:lang(zh-Hant-TW) .cards b{font-family:'Noto Serif TC','Songti TC',serif}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+.top{position:sticky;top:0;z-index:5;background:rgba(9,8,17,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid rgba(217,180,106,.28)}
+.top .in{max-width:1080px;margin:0 auto;padding:9px 18px;display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#f3e6c8;font-weight:700;font-size:17px;letter-spacing:.14em}
+.brand:hover{text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:8px;box-shadow:0 0 0 1px rgba(217,180,106,.5),0 2px 10px rgba(0,0,0,.5)}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav a{color:#d8d0e6;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.nav a.on{color:#1b1306;background:linear-gradient(180deg,#f0d08c,#c99a48)}.nav a:hover{text-decoration:none;background:rgba(255,255,255,.08)}.nav a.on:hover{background:linear-gradient(180deg,#f0d08c,#c99a48)}
+.langs{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.langs a,#theme{color:#cfc6de;font:inherit;font-size:12.5px;line-height:1.4;border:1px solid rgba(217,180,106,.3);background:transparent;padding:3px 9px;border-radius:999px;cursor:pointer}
+.langs a.on{color:#f3e6c8;border-color:rgba(217,180,106,.8);background:rgba(217,180,106,.14)}.langs a:hover,#theme:hover{text-decoration:none;background:rgba(255,255,255,.08)}
+.band{position:relative;height:210px;overflow:hidden;border-bottom:1px solid var(--line)}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,20,.15),rgba(11,10,20,.35) 45%,var(--bg) 100%)}
+html[data-theme=light] .band::after{background:linear-gradient(180deg,rgba(245,241,232,0),rgba(245,241,232,.35) 50%,var(--bg) 100%)}
+.band .cap{position:absolute;z-index:1;left:0;right:0;bottom:16px;max-width:1080px;margin:0 auto;padding:0 18px}
+.band h1{margin:0;font-size:28px;line-height:1.3;color:#f6ecd6;text-shadow:0 2px 14px rgba(0,0,0,.8);letter-spacing:.01em}
+html[data-theme=light] .band h1{color:#1d1726;text-shadow:0 1px 10px rgba(255,255,255,.8)}
+.band .meta{color:#d7cde6;font-size:13px;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+html[data-theme=light] .band .meta{color:#4b445a;text-shadow:none}
+.wrap{max-width:1080px;margin:0 auto;padding:22px 18px 48px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px}
+.orn{position:relative;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);
+ background-image:linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold));
+ background-repeat:no-repeat;background-size:20px 1.5px,1.5px 20px,20px 1.5px,1.5px 20px,20px 1.5px,1.5px 20px,20px 1.5px,1.5px 20px;
+ background-position:-1px -1px,-1px -1px,calc(100% + 1px) -1px,calc(100% + 1px) -1px,-1px calc(100% + 1px),-1px calc(100% + 1px),calc(100% + 1px) calc(100% + 1px),calc(100% + 1px) calc(100% + 1px)}
+.orn::before,.orn::after{content:"";position:absolute;width:5px;height:5px;background:var(--gold);transform:rotate(45deg);top:5px;left:5px;opacity:.9}
+.orn::after{left:auto;right:5px}
+.toc{position:sticky;top:78px;align-self:start;padding:14px 16px;font-size:14px;max-height:calc(100vh - 96px);overflow:auto}
+.toc summary{list-style:none;cursor:pointer;color:var(--gold);font-size:12px;letter-spacing:.16em;font-weight:700;margin-bottom:6px}
+.toc summary::-webkit-details-marker{display:none}
+.toc:not([open]) summary{margin:0}.toc summary::after{content:" ▾";opacity:.7}
+.toc a{display:block;color:var(--ink);opacity:.86;padding:4px 0;line-height:1.45;border-bottom:1px dashed rgba(217,180,106,.10)}.toc a:hover{color:var(--gold);opacity:1;text-decoration:none}
+main{padding:26px 34px 30px;min-width:0}
+h2{font-size:20px;margin:38px 0 10px;padding-top:18px;border-top:1px solid var(--line);letter-spacing:.01em;color:var(--ink)}
+h2::before{content:"◆";color:var(--gold);font-size:.62em;margin-right:.55em;vertical-align:.22em;text-shadow:0 0 10px rgba(217,180,106,.6)}
+main>h2:first-child{border-top:0;padding-top:0;margin-top:4px}
+h3{font-size:16.5px;margin:24px 0 6px;color:var(--gold2)}
+html[data-theme=light] h3{color:var(--gold)}
+.q{margin:14px 0 0;background:var(--chip);border:1px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;padding:10px 14px;color:var(--ink)}
+.q+p{margin:0 0 4px;background:var(--chip);border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;padding:2px 14px 12px}
+p{margin:9px 0}ul{padding-left:20px;margin:9px 0}li{margin:4px 0}li::marker{color:var(--gold)}
+b{color:var(--ink);font-weight:700}
+.tbl{overflow-x:auto;margin:12px 0 16px;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.6}
+th{background:var(--th);text-align:left;font-weight:700;white-space:nowrap;color:var(--gold2)}
+html[data-theme=light] th{color:var(--gold)}
+td,th{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td{min-width:4.5em}td.n{white-space:nowrap}table{overflow-wrap:normal}
+tr:last-child td{border-bottom:0}tr:nth-child(even) td{background:rgba(217,180,106,.035)}
+.foot{max-width:1080px;margin:0 auto;padding:6px 18px 44px;color:var(--muted);font-size:13px;text-align:center;line-height:1.7}
+.foot .rule{height:1px;margin:0 auto 14px;max-width:420px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.6}
+.hero{position:relative;min-height:440px;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,20,.88) 0%,rgba(11,10,20,.5) 42%,rgba(11,10,20,0) 70%),linear-gradient(180deg,transparent 55%,var(--bg) 100%)}
+.hero .cap{position:relative;z-index:1;max-width:1080px;width:100%;margin:0 auto;padding:0 22px 40px}
+.hero .icon{width:84px;height:84px;border-radius:20px;box-shadow:0 0 0 1px rgba(217,180,106,.6),0 8px 30px rgba(0,0,0,.6)}
+.hero h1{font-size:40px;margin:14px 0 4px;letter-spacing:.2em;color:#f6ecd6;text-shadow:0 0 24px rgba(217,180,106,.35),0 2px 12px rgba(0,0,0,.8)}
+.hero h1 small{display:block;font-size:15px;letter-spacing:.3em;color:#d9b46a;margin-top:2px}
+.hero p{color:#ddd4ea;margin:6px 0 0;max-width:460px;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.sect{max-width:1080px;margin:26px auto 0;padding:0 18px;color:var(--gold);font-size:12.5px;letter-spacing:.2em;font-weight:700}
+.cards{max-width:1080px;margin:10px auto 8px;padding:0 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cards.l4{grid-template-columns:repeat(4,1fr);margin-bottom:34px}
+.cards a{display:block;padding:20px 22px 18px;color:var(--ink);transition:transform .15s,border-color .15s}
+.cards a:hover{text-decoration:none;border-color:rgba(217,180,106,.7);transform:translateY(-2px)}
+.cards a.on{border-color:rgba(217,180,106,.7)}
+.cards b{display:block;font-size:18px;margin-bottom:4px;font-weight:700}.cards span{color:var(--muted);font-size:14px;line-height:1.6;display:block}
+.cards .l4 b{font-size:16px}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}.toc{position:static;max-height:none}main{padding:22px 18px 24px}.brand{order:1}#theme{order:2;margin-left:auto}.nav{margin-left:0;order:3;width:100%}.langs{order:4;width:100%}
+ .cards{grid-template-columns:1fr}.cards.l4{grid-template-columns:1fr 1fr}.band{height:150px}.band h1{font-size:22px}
+ .hero{min-height:560px}.hero::after{background:linear-gradient(180deg,rgba(11,10,20,.05) 0%,rgba(11,10,20,.25) 45%,rgba(11,10,20,.85) 78%,var(--bg) 100%)}.hero h1{font-size:32px}.hero picture img{object-position:50% 0%}}
+@media (max-width:420px){body{font-size:16px}.nav a{padding:5px 10px;font-size:13.5px}.brand{font-size:15px}}
+</style><script>document.addEventListener('DOMContentLoaded',function(){var t=document.querySelector('.toc');if(t&&window.matchMedia('(max-width:820px)').matches)t.removeAttribute('open');var b=document.getElementById('theme');if(b)b.onclick=function(){var d=document.documentElement,l=d.getAttribute('data-theme')!=='light';if(l)d.setAttribute('data-theme','light');else d.removeAttribute('data-theme');try{localStorage.setItem('idiem-theme',l?'light':'dark')}catch(e){}};});</script></head><body><header class="top"><div class="in"><a class="brand" href="index.html"><img src="icon.png" alt="">IDIEM</a><nav class="nav"><a href="privacy.html" class="on">개인정보처리방침</a><a href="terms.html" class="">이용약관</a><a href="support.html" class="">고객센터</a></nav><nav class="langs" aria-label="Language"><a href="privacy.html" hreflang="ko" lang="ko" class="on">한국어</a><a href="privacy_en.html" hreflang="en" lang="en" class="">English</a><a href="privacy_ja.html" hreflang="ja" lang="ja" class="">日本語</a><a href="privacy_zh_TW.html" hreflang="zh-Hant-TW" lang="zh-Hant-TW" class="">繁體中文</a></nav><button id="theme" type="button" aria-label="밝게/어둡게" title="밝게/어둡게">◐</button></div></header><div class="band"><img src="img/band_archive.webp" alt="" style="object-position:50% 40%" decoding="async"><div class="cap"><h1>이디엠 개인정보처리방침</h1><div class="meta">최종 업데이트 2026-12-03</div></div></div><div class="wrap"><details class="toc orn" open><summary>목차</summary><a href="#s3">1. 한눈에 보기</a><a href="#s11">2. 처리하는 개인정보 항목, 목적, 보유 기간</a><a href="#s18">3. 기기와 iCloud에 저장되는 정보</a><a href="#s25">4. 인앱결제</a><a href="#s30">5. 광고(Google AdMob)와 행태정보</a><a href="#s41">6. 개인정보 처리의 위탁</a><a href="#s45">7. 개인정보의 국외 이전</a><a href="#s51">8. 개인정보의 제3자 제공</a><a href="#s53">9. 보유 기간과 파기</a><a href="#s62">10. 이용자와 법정대리인의 권리</a><a href="#s69">11. 아동의 개인정보</a><a href="#s71">12. 안전성 확보 조치</a><a href="#s78">13. 자동 수집 장치</a><a href="#s80">14. 개인정보 보호책임자</a><a href="#s86">15. 권익침해 구제방법</a><a href="#s93">16. 국외 이용자</a><a href="#s98">17. 방침의 변경</a></details><main class="orn ">
+<p>시행일: 2026년 12월 10일 · <a href="privacy_en.html">English</a> · <a href="privacy_ja.html">日本語</a> · <a href="privacy_zh_TW.html">繁體中文</a></p>
+<p>단독행동(이하 "회사")은 「이디엠(IDIEM)」(이하 "앱") 이용자의 개인정보를 중요하게 여기며 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 앱과 이 안내 페이지에서 회사가 어떤 정보를 왜, 얼마 동안 처리하는지와 이용자가 권리를 행사하는 방법을 알려 드립니다.</p>
+<h2 id="s3">1. 한눈에 보기</h2>
+<ul>
+<li>앱에는 회원가입이 없습니다. 앱을 처음 실행하면 이름·이메일·전화번호 없이 임의의 번호로 된 익명 계정이 자동으로 만들어집니다.</li>
+<li>이 익명 계정으로 순위표, 주간 순위 보상, 강화·뽑기·결제 기록 보관, 진행 백업을 제공합니다. 서버는 Supabase(데이터 저장 위치: 대한민국 서울)를 이용합니다.</li>
+<li>어려움 모드의 추가 도전을 위한 보상형 광고는 Google AdMob이 제공하며, Google이 기기 정보 등을 직접 수집합니다. "기록 보관자의 인장"을 구매한 이용자는 광고 SDK가 아예 켜지지 않아 이 수집이 없습니다. 앱은 추적 허용(App Tracking Transparency)을 요청하지 않으므로 광고 식별자(IDFA)에 접근하지 않습니다.</li>
+<li>위치, 연락처, 사진, 카메라, 마이크 정보는 처리하지 않습니다. 개인정보를 판매하지 않습니다.</li>
+<li>이메일로 기록 번호를 보내 서버의 기록 삭제를 요청할 수 있습니다. 다만 결제 기록은 법령에 따라 5년간 보관합니다.</li>
+</ul>
+<h2 id="s11">2. 처리하는 개인정보 항목, 목적, 보유 기간</h2>
+<p>회사는 앱 서비스 제공(계약의 이행)에 필요한 최소한의 정보만 처리하며 이름, 이메일 주소, 전화번호는 수집하지 않습니다(문의한 경우 제외).</p>
+<div class="tbl"><table><tr><th>구분</th><th>항목</th><th>목적</th><th>보유 기간</th></tr><tr><td class=n>익명 계정(자동)</td><td>임의로 만든 사용자 번호(UUID), 계정 생성·최근 접속 일시, 로그인 유지용 인증 토큰</td><td>온라인 기능 제공, 이용자 구분, 부정 이용 방지</td><td>삭제 요청 또는 서비스 종료 시까지</td></tr><tr><td class=n>순위표</td><td>순위표 이름(이용자가 정한 2~12자), 장별 점수, 플레이 시간(초), 전투력, 사용한 캐릭터, 앱 버전, 제출 일시와 서버 검증 결과</td><td>순위표 운영, 점수 검증과 부정 기록 차단</td><td>삭제 요청 또는 서비스 종료 시까지</td></tr><tr><td class=n>주간 순위 보상</td><td>정산한 주, 순위표, 순위와 참가자 수, 지급한 보상, 칭호, 지급 일시</td><td>주간 보상 지급, 중복 지급 방지</td><td>삭제 요청 또는 서비스 종료 시까지</td></tr><tr><td class=n>성장 기록</td><td>기록 종류(무기 강화·복구·외형 뽑기·강화 뽑기·결제), 캐릭터, 강화 전후 단계, 결과, 사용한 방지 방식, 사용한 재료(하락 방지권·파괴 방지권 포함), 뽑기 결과, 그때 화면에 표시된 확률, 시도 직후 보유 재화, 기록 고유 번호(기기에서 임의로 만든 설치 번호와 순번), 기기 시각, 앱 버전. 결제 기록에는 App Store 거래 번호, 상품 ID, 상품의 원화 표시 가격, 결제 환경(실제 결제·시험 결제), 지급 내역</td><td>강화·뽑기·결제 결과 확인과 복구, 중복 지급 방지, 문의 처리, 부정 이용 방지</td><td>결제 기록(대금 결제·재화 공급 기록): 결제일부터 5년(「전자상거래 등에서의 소비자보호에 관한 법률」). 그 밖의 기록: 삭제 요청 또는 서비스 종료 시까지</td></tr><tr><td class=n>진행 백업</td><td>게임 저장 데이터 사본(이야기·장 진행, 재화, 무기·보석·외형, 결제 지급 장부의 거래 번호 등), 저장 무결성 서명, 저장 시각, 앱 버전, 크기</td><td>기기 분실·저장 손상·강화 중 앱 종료 시 진행 복구</td><td>이용자마다 최근 10개만 보관(오래된 것은 자동 삭제), 삭제 요청 시 전부 삭제</td></tr><tr><td class=n>자동 생성 정보</td><td>접속 IP 주소, 접속 일시, 요청 기록(서버 운영·보안 로그)</td><td>보안 사고 대응, 장애 분석, 부정 이용 방지</td><td>Supabase의 로그 보관 기간에 따라 짧은 기간 보관 후 자동 삭제</td></tr><tr><td class=n>문의</td><td>이메일 주소 또는 전화번호, 문의 내용, 기록 번호, 이용자가 보낸 첨부(결제 영수증, 화면 캡처 등)</td><td>문의 답변, 결제·환불·복구 등 분쟁 처리</td><td>처리 완료 후 3년(「전자상거래 등에서의 소비자보호에 관한 법률」의 소비자 불만·분쟁처리 기록)</td></tr></table></div>
+<ul>
+<li>순위표에는 순위표 이름, 점수, 전투력, 사용한 캐릭터, 주간 칭호가 다른 이용자에게 공개됩니다. 이름을 정하지 않으면 "이름 없는 봉인자"로 표시됩니다. 실명이나 연락처를 순위표 이름으로 쓰지 마세요.</li>
+<li>"기록 번호"는 사용자 번호의 앞 8자리로, 설정의 "기록 보관"에 표시됩니다. 문의할 때 이 번호로 이용자의 기록을 찾습니다.</li>
+</ul>
+<h2 id="s18">3. 기기와 iCloud에 저장되는 정보</h2>
+<ul>
+<li>게임 진행(이야기 진행, 재화, 무기·보석, 외형, 설정)은 기기의 앱 전용 저장 공간에 저장됩니다. 저장 파일에는 변조를 알아보기 위한 서명이 함께 기록되며, 변조가 확인된 기록은 순위표에 올라가지 않습니다.</li>
+<li>서버 접속 정보(인증 토큰, 사용자 번호, 순위표 이름)는 기기 안에만 따로 저장됩니다.</li>
+<li>이용자가 iCloud에 로그인한 경우 진행의 사본이 이용자 본인의 iCloud(Apple의 키-값 저장소)에 저장되어 앱을 다시 설치하거나 기기를 바꿔도 이어서 할 수 있습니다. 이 사본은 이용자의 Apple 계정에만 보관되며 회사는 접근할 수 없습니다. iCloud 백업 상태는 앱 설정의 "기록 보관"에서 확인할 수 있습니다.</li>
+<li>서버로 보내지 못한 성장 기록은 기기에 최대 500건까지 보관했다가 연결되면 자동으로 보내고, 저장이 확인되면 기기에서 지웁니다.</li>
+</ul>
+<h2 id="s25">4. 인앱결제</h2>
+<ul>
+<li>결제 수단, 이름, 이메일 등 결제 정보는 Apple이 처리하며 회사는 이를 받거나 저장하지 않습니다. Apple의 개인정보처리방침이 적용됩니다.</li>
+<li>앱은 결제 결과의 거래 번호와 상품 ID만 받아 상품을 지급하고, 같은 결제가 두 번 지급되지 않도록 기기의 지급 장부와 위 2조의 성장 기록·진행 백업에 기록합니다.</li>
+</ul>
+<h2 id="s30">5. 광고(Google AdMob)와 행태정보</h2>
+<ul>
+<li>앱은 어려움 모드의 추가 도전을 위해 Google LLC의 AdMob 보상형 광고를 씁니다. 광고 시청은 선택이며, "기록 보관자의 인장"을 구매한 이용자에게는 광고가 표시되지 않습니다.</li>
+<li>광고를 원활히 보여 주기 위해 앱을 실행하면 광고 SDK가 시작되고 광고 한 편을 미리 받아 둡니다. 이 과정에서 광고를 보지 않더라도 아래 정보가 Google로 전송될 수 있습니다. 기록 보관자의 인장을 가진 이용자는 광고 SDK가 아예 시작되지 않으므로 Google로 정보가 전송되지 않습니다.</li>
+<li>Google이 수집할 수 있는 정보: 기기 정보(기종, 운영체제 버전, 언어, 앱 정보), IP 주소와 이를 통한 대략적인 위치, Apple이 앱 개발사 단위로 제공하는 식별자(IDFV), 광고 요청·노출·시청·클릭 기록, 오류·성능 진단 정보.</li>
+<li>앱은 추적 허용 창을 띄우지 않으므로 광고 식별자(IDFA)는 수집되지 않으며, 다른 회사의 앱·웹사이트 활동과 연결하는 추적을 하지 않습니다.</li>
+<li>이용 목적: 광고 제공과 성과 측정, 노출 횟수 제한, 부정 광고·사기 방지. 회사는 Google이 수집한 개별 정보를 받지 않으며 집계된 광고 보고서만 봅니다.</li>
+<li>유럽경제지역, 영국, 스위스 등 법령상 동의가 필요한 지역에서는 처음 실행할 때 Google의 동의 창(UMP)이 표시되고, 이용자가 고른 대로 광고가 제공됩니다. 이 지역에서는 앱 설정의 "광고 개인정보 선택"에서 언제든지 선택을 다시 바꿀 수 있습니다.</li>
+<li>이용자가 직접 할 수 있는 것: 기록 보관자의 인장을 구매하면 광고 SDK가 켜지지 않습니다. iPhone의 "설정 &gt; 개인정보 보호 및 보안 &gt; 추적"에서 "앱이 추적을 요청하도록 허용"을 끌 수 있고, <a href="https://myadcenter.google.com/">Google 내 광고 센터</a>에서 맞춤 광고를 끌 수 있습니다. 광고와 관련된 정보 전송을 원하지 않으면 기기의 네트워크 연결을 끈 상태로 플레이할 수 있습니다(이 경우 순위표 등 온라인 기능은 쓸 수 없습니다).</li>
+<li>Google의 처리 방식: <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 앱의 정보를 사용하는 방식</a>. Google이 수집한 정보의 보유 기간은 Google의 정책을 따릅니다.</li>
+</ul>
+<h2 id="s41">6. 개인정보 처리의 위탁</h2>
+<p>회사는 서비스 제공을 위해 아래와 같이 개인정보 처리 업무를 위탁합니다. 회사는 위탁 계약에서 개인정보를 위탁 업무 외에 쓰지 못하게 하고, 안전하게 관리하도록 정하고 있습니다.</p>
+<div class="tbl"><table><tr><th>수탁자</th><th>위탁 업무</th></tr><tr><td>Supabase Pte. Ltd.(싱가포르)</td><td>서버, 데이터베이스, 익명 로그인 인증의 운영과 데이터 보관</td></tr></table></div>
+<p>Supabase는 데이터 보관에 Amazon Web Services의 서울 리전(ap-northeast-2)을 이용합니다. 수탁자가 바뀌면 이 방침으로 알립니다.</p>
+<h2 id="s45">7. 개인정보의 국외 이전</h2>
+<p>회사는 「개인정보 보호법」 제28조의8 제1항 제3호에 따라 서비스 제공 계약의 이행을 위해 다음과 같이 개인정보를 국외로 이전하거나 국외에서 접근할 수 있게 합니다.</p>
+<div class="tbl"><table><tr><th>구분</th><th>Supabase</th><th>Google(광고)</th></tr><tr><td class=n>이전받는 자와 연락처</td><td>Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapore 049513 · privacy@supabase.com</td><td>Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA · <a href="https://support.google.com/policies/contact/general_privacy_form">Google 개인정보 문의</a></td></tr><tr><td class=n>이전되는 국가</td><td>데이터는 대한민국(서울)에 저장됩니다. 운영·보안·기술 지원을 위해 싱가포르, 미국 등 수탁자와 그 하위 수탁자의 소재국에서 원격으로 접근할 수 있습니다.</td><td>미국 등 Google의 데이터 처리 국가</td></tr><tr><td class=n>이전 항목</td><td>위 2조의 익명 계정, 순위표, 주간 순위 보상, 성장 기록, 진행 백업, 자동 생성 정보</td><td>위 5조의 기기 정보, IP 주소, IDFV, 광고 이용 기록, 진단 정보</td></tr><tr><td class=n>이전 일시와 방법</td><td>앱이 온라인 기능을 쓸 때마다 암호화된 네트워크(HTTPS)로 전송</td><td>광고 SDK가 시작되거나 광고를 요청·표시할 때 암호화된 네트워크로 전송</td></tr><tr><td class=n>이용 목적</td><td class=n>위 6조의 위탁 업무</td><td>광고 제공·측정, 부정 광고 방지</td></tr><tr><td class=n>보유·이용 기간</td><td>위 2조의 보유 기간(삭제 요청 또는 서비스 종료 시까지, 결제 기록은 5년)</td><td>Google의 정책에 따른 기간</td></tr></table></div>
+<ul>
+<li>거부 방법과 효과: 국외 이전을 원하지 않으면 기기의 네트워크 연결을 끈 상태로 플레이하거나 이메일로 서버 기록의 삭제를 요청할 수 있습니다(광고 관련 전송은 기록 보관자의 인장 구매로도 멈출 수 있습니다). 이 경우 이야기와 전투는 그대로 할 수 있지만 순위표, 주간 순위 보상, 서버 기록 보관은 쓸 수 없고, 강화·결제 문제가 생겼을 때 서버 기록을 근거로 한 복구가 어려울 수 있습니다. 결제에는 App Store 연결이 필요합니다.</li>
+</ul>
+<h2 id="s51">8. 개인정보의 제3자 제공</h2>
+<p>회사는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다만 법령에 따라 수사기관 등이 적법한 절차로 요구하는 경우는 예외입니다. Google이 광고 SDK로 직접 수집하는 정보는 위 5조와 7조에 따릅니다.</p>
+<h2 id="s53">9. 보유 기간과 파기</h2>
+<ul>
+<li>서버의 정보는 위 2조의 기간 동안 보관합니다. 진행 백업은 이용자마다 최근 10개만 남기고 오래된 것은 저장할 때 자동으로 지웁니다.</li>
+<li>이메일로 기록 번호를 보내 삭제를 요청하면 지체 없이(요청을 받은 날부터 10일 안에) 서버의 계정, 순위표 기록, 주간 보상 기록, 성장 기록, 진행 백업을 지우고 결과를 알려 드립니다. 지운 기록은 되돌릴 수 없으며, 기기에 저장된 진행은 남습니다.</li>
+<li>다만 성장 기록 가운데 결제 기록(App Store 거래 번호, 상품 ID, 표시 가격, 지급 내역 등 대금 결제와 재화 공급에 관한 기록)은 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 결제일부터 5년간 다른 정보와 분리해 보관한 뒤 파기합니다. 이 기록은 결제·환불 분쟁 처리와 법령상 의무 이행 외에는 쓰지 않습니다.</li>
+<li>서비스를 종료하면 서버의 정보를 지체 없이 파기합니다. 다만 법령에 따라 보존해야 하는 정보는 그 기간 동안 다른 정보와 분리해 보관한 뒤 파기합니다.</li>
+<li>파기 방법: 데이터베이스의 기록은 복구할 수 없도록 삭제하고, 문의 메일은 메일 계정에서 삭제합니다.</li>
+<li>기기의 정보는 앱을 삭제하면 지워집니다. iCloud 사본과 iOS 기기 백업은 이용자의 Apple 계정 설정에 따릅니다.</li>
+</ul>
+<h2 id="s62">10. 이용자와 법정대리인의 권리</h2>
+<ul>
+<li>이용자는 언제든지 자신의 개인정보 열람, 정정, 삭제, 처리정지, 동의 철회를 요구할 수 있습니다.</li>
+<li>순위표 이름은 앱에서 바꿀 수 있습니다. 서버 기록의 열람이나 삭제는 이메일로 요청해 주세요. 광고 동의가 필요한 지역에서는 앱 설정의 "광고 개인정보 선택"에서 광고 동의를 바꿀 수 있습니다.</li>
+<li>그 밖의 요청은 아래 이메일로 기록 번호와 함께 보내 주세요. 회사는 계정에 이름이나 연락처가 없으므로 기록 번호(필요하면 결제 영수증)로 본인 여부를 확인하며, 요청을 받은 날부터 10일 안에 조치하고 결과를 알려 드립니다.</li>
+<li>법정대리인이나 위임을 받은 대리인을 통해서도 요구할 수 있습니다.</li>
+</ul>
+<h2 id="s69">11. 아동의 개인정보</h2>
+<p>앱은 특정 연령을 대상으로 정보를 수집하지 않으며 이름이나 연락처를 묻지 않습니다. 만 14세 미만 아동은 문의 전에 법정대리인의 동의를 받아 주세요. 회사가 법정대리인의 동의 없이 만 14세 미만 아동의 개인정보를 처리한 사실을 알게 되면 지체 없이 삭제합니다.</p>
+<h2 id="s71">12. 안전성 확보 조치</h2>
+<ul>
+<li>앱과 서버 사이의 통신은 모두 암호화(HTTPS)됩니다.</li>
+<li>서버의 표는 행 단위 보안(RLS)으로 직접 읽거나 쓸 수 없게 막고, 정해진 서버 함수로만 접근하게 합니다. 각 이용자는 자기 기록만 다룰 수 있습니다.</li>
+<li>데이터베이스 관리 권한은 대표자만 가지며, 관리 비밀번호는 앱과 분리해 보관합니다.</li>
+<li>저장 파일에는 무결성 서명을 함께 기록해 변조를 알아봅니다.</li>
+</ul>
+<h2 id="s78">13. 자동 수집 장치</h2>
+<p>앱은 쿠키를 쓰지 않습니다. 광고 SDK의 정보 수집은 위 5조와 같습니다. 이 안내 페이지는 GitHub Pages로 제공되며, 접속 기록은 GitHub의 개인정보처리방침에 따라 GitHub가 처리할 수 있습니다. 회사는 이 페이지에서 쿠키나 분석 도구를 쓰지 않습니다. 페이지의 글꼴은 Google Fonts와 jsDelivr에서 불러오며, 이 과정에서 해당 서비스에 접속 IP 주소가 전달될 수 있습니다. 밝게/어둡게 선택은 브라우저에만 저장됩니다.</p>
+<h2 id="s80">14. 개인정보 보호책임자</h2>
+<ul>
+<li>성명: 김성철 (단독행동 대표)</li>
+<li>이메일: sungcheol1998@gmail.com</li>
+<li>전화(안심번호): 050-6825-8576</li>
+</ul>
+<h2 id="s86">15. 권익침해 구제방법</h2>
+<p>개인정보 침해에 대한 상담이나 분쟁 해결은 아래 기관에 문의할 수 있습니다.</p>
+<ul>
+<li>개인정보분쟁조정위원회: 1833-6972 (www.kopico.go.kr)</li>
+<li>개인정보침해신고센터: 118 (privacy.kisa.or.kr)</li>
+<li>대검찰청: 1301 (www.spo.go.kr) · 경찰청: 182 (ecrm.police.go.kr)</li>
+</ul>
+<h2 id="s93">16. 국외 이용자</h2>
+<ul>
+<li>회사는 대한민국의 사업자이며 이 방침은 대한민국 법령을 기준으로 합니다. 다른 나라의 이용자에게도 같은 기준으로 정보를 처리하고, 이용자 거주국의 개인정보 보호 법령이 보장하는 권리(열람, 정정, 삭제, 처리 제한, 이동, 이의 제기, 감독기관에 대한 민원 등)를 존중합니다.</li>
+<li>유럽경제지역·영국 이용자의 경우 처리 근거는 서비스 계약의 이행(계정, 순위표, 기록 보관, 결제 지급), 정당한 이익(보안, 부정 이용 방지), 동의(동의가 필요한 광고)입니다. 정보는 위 7조의 국가로 이전될 수 있으며, 수탁자는 표준계약조항 등 적절한 보호 조치를 따릅니다.</li>
+</ul>
+<h2 id="s98">17. 방침의 변경</h2>
+<p>이 방침이 바뀌면 시행 7일 전부터(이용자의 권리에 중요한 변경은 30일 전부터) 앱 업데이트 또는 이 페이지로 알립니다.</p>
+<ul>
+<li>공고일: 2026년 12월 3일 · 시행일: 2026년 12월 10일</li>
+</ul></main></div><div class="foot"><div class="rule"></div>© 2026 IDIEM · 단독행동 · <a href="support.html">문의</a></div></body></html>

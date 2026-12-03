@@ -1,0 +1,221 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0b0a14"><meta name="description" content="封印の下で消された記録を追い、巨大なボスに挑むアクションゲーム"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="alternate" hreflang="ko" href="https://raon98.github.io/idiem-legal/terms.html"><link rel="alternate" hreflang="en" href="https://raon98.github.io/idiem-legal/terms_en.html"><link rel="alternate" hreflang="ja" href="https://raon98.github.io/idiem-legal/terms_ja.html"><link rel="alternate" hreflang="zh-Hant-TW" href="https://raon98.github.io/idiem-legal/terms_zh_TW.html"><title>IDIEM 利用規約</title><script>(function(){var d=document.documentElement,q=location.search.match(/theme=(light|dark)/),t=q?q[1]:null;try{t=t||localStorage.getItem('idiem-theme')}catch(e){}if(t==='light')d.setAttribute('data-theme','light');})();</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700&display=swap"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style>
+:root{color-scheme:dark;--bg:#0b0a14;--bg2:#141026;--card:rgba(21,17,36,.86);--ink:#efe8da;--muted:#b5adc8;--line:rgba(217,180,106,.20);--gold:#d9b46a;--gold2:#ffdb8c;--chip:rgba(217,180,106,.07);--th:rgba(217,180,106,.10);--glow:rgba(124,76,214,.22);--shadow:0 10px 40px rgba(0,0,0,.45)}
+html[data-theme=light]{color-scheme:light;--bg:#f5f1e8;--bg2:#ece5d6;--card:rgba(255,253,248,.94);--ink:#211c2c;--muted:#5d566d;--line:rgba(138,100,32,.24);--gold:#8a6420;--gold2:#7a5513;--chip:rgba(138,100,32,.06);--th:rgba(138,100,32,.09);--glow:rgba(124,76,214,.10);--shadow:0 8px 28px rgba(60,40,10,.10)}
+*{box-sizing:border-box}html,body{overflow-x:clip}html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);background:var(--bg);background-image:radial-gradient(1200px 600px at 15% -10%,var(--glow),transparent 60%),radial-gradient(900px 500px at 100% 0%,rgba(217,180,106,.08),transparent 60%);background-attachment:fixed;font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Hiragino Sans','PingFang TC','Noto Sans KR','Noto Sans JP','Noto Sans TC',sans-serif;line-height:1.8;font-size:16.5px;word-break:keep-all;overflow-wrap:anywhere}
+:lang(ja) body,:lang(zh-Hant-TW) body{word-break:normal}
+.serif,h1,h2,.brand,.hero h1,.cards b{font-family:'Noto Serif KR','Noto Serif JP','Noto Serif TC','Apple SD Gothic Neo',serif}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) .cards b{font-family:'Noto Serif JP','Hiragino Mincho ProN',serif}
+:lang(zh-Hant-TW) h1,:lang(zh-Hant-TW) h2,:lang(zh-Hant-TW) .cards b{font-family:'Noto Serif TC','Songti TC',serif}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+.top{position:sticky;top:0;z-index:5;background:rgba(9,8,17,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid rgba(217,180,106,.28)}
+.top .in{max-width:1080px;margin:0 auto;padding:9px 18px;display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#f3e6c8;font-weight:700;font-size:17px;letter-spacing:.14em}
+.brand:hover{text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:8px;box-shadow:0 0 0 1px rgba(217,180,106,.5),0 2px 10px rgba(0,0,0,.5)}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav a{color:#d8d0e6;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.nav a.on{color:#1b1306;background:linear-gradient(180deg,#f0d08c,#c99a48)}.nav a:hover{text-decoration:none;background:rgba(255,255,255,.08)}.nav a.on:hover{background:linear-gradient(180deg,#f0d08c,#c99a48)}
+.langs{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.langs a,#theme{color:#cfc6de;font:inherit;font-size:12.5px;line-height:1.4;border:1px solid rgba(217,180,106,.3);background:transparent;padding:3px 9px;border-radius:999px;cursor:pointer}
+.langs a.on{color:#f3e6c8;border-color:rgba(217,180,106,.8);background:rgba(217,180,106,.14)}.langs a:hover,#theme:hover{text-decoration:none;background:rgba(255,255,255,.08)}
+.band{position:relative;height:210px;overflow:hidden;border-bottom:1px solid var(--line)}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,20,.15),rgba(11,10,20,.35) 45%,var(--bg) 100%)}
+html[data-theme=light] .band::after{background:linear-gradient(180deg,rgba(245,241,232,0),rgba(245,241,232,.35) 50%,var(--bg) 100%)}
+.band .cap{position:absolute;z-index:1;left:0;right:0;bottom:16px;max-width:1080px;margin:0 auto;padding:0 18px}
+.band h1{margin:0;font-size:28px;line-height:1.3;color:#f6ecd6;text-shadow:0 2px 14px rgba(0,0,0,.8);letter-spacing:.01em}
+html[data-theme=light] .band h1{color:#1d1726;text-shadow:0 1px 10px rgba(255,255,255,.8)}
+.band .meta{color:#d7cde6;font-size:13px;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+html[data-theme=light] .band .meta{color:#4b445a;text-shadow:none}
+.wrap{max-width:1080px;margin:0 auto;padding:22px 18px 48px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px}
+.orn{position:relative;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);
+ background-image:linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold)),linear-gradient(var(--gold),var(--gold));
+ background-repeat:no-repeat;background-size:20px 1.5px,1.5px 20px,20px 1.5px,1.5px 20px,20px 1.5px,1.5px 20px,20px 1.5px,1.5px 20px;
+ background-position:-1px -1px,-1px -1px,calc(100% + 1px) -1px,calc(100% + 1px) -1px,-1px calc(100% + 1px),-1px calc(100% + 1px),calc(100% + 1px) calc(100% + 1px),calc(100% + 1px) calc(100% + 1px)}
+.orn::before,.orn::after{content:"";position:absolute;width:5px;height:5px;background:var(--gold);transform:rotate(45deg);top:5px;left:5px;opacity:.9}
+.orn::after{left:auto;right:5px}
+.toc{position:sticky;top:78px;align-self:start;padding:14px 16px;font-size:14px;max-height:calc(100vh - 96px);overflow:auto}
+.toc summary{list-style:none;cursor:pointer;color:var(--gold);font-size:12px;letter-spacing:.16em;font-weight:700;margin-bottom:6px}
+.toc summary::-webkit-details-marker{display:none}
+.toc:not([open]) summary{margin:0}.toc summary::after{content:" ▾";opacity:.7}
+.toc a{display:block;color:var(--ink);opacity:.86;padding:4px 0;line-height:1.45;border-bottom:1px dashed rgba(217,180,106,.10)}.toc a:hover{color:var(--gold);opacity:1;text-decoration:none}
+main{padding:26px 34px 30px;min-width:0}
+h2{font-size:20px;margin:38px 0 10px;padding-top:18px;border-top:1px solid var(--line);letter-spacing:.01em;color:var(--ink)}
+h2::before{content:"◆";color:var(--gold);font-size:.62em;margin-right:.55em;vertical-align:.22em;text-shadow:0 0 10px rgba(217,180,106,.6)}
+main>h2:first-child{border-top:0;padding-top:0;margin-top:4px}
+h3{font-size:16.5px;margin:24px 0 6px;color:var(--gold2)}
+html[data-theme=light] h3{color:var(--gold)}
+.q{margin:14px 0 0;background:var(--chip);border:1px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;padding:10px 14px;color:var(--ink)}
+.q+p{margin:0 0 4px;background:var(--chip);border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;padding:2px 14px 12px}
+p{margin:9px 0}ul{padding-left:20px;margin:9px 0}li{margin:4px 0}li::marker{color:var(--gold)}
+b{color:var(--ink);font-weight:700}
+.tbl{overflow-x:auto;margin:12px 0 16px;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.6}
+th{background:var(--th);text-align:left;font-weight:700;white-space:nowrap;color:var(--gold2)}
+html[data-theme=light] th{color:var(--gold)}
+td,th{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td{min-width:4.5em}td.n{white-space:nowrap}table{overflow-wrap:normal}
+tr:last-child td{border-bottom:0}tr:nth-child(even) td{background:rgba(217,180,106,.035)}
+.foot{max-width:1080px;margin:0 auto;padding:6px 18px 44px;color:var(--muted);font-size:13px;text-align:center;line-height:1.7}
+.foot .rule{height:1px;margin:0 auto 14px;max-width:420px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.6}
+.hero{position:relative;min-height:440px;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,20,.88) 0%,rgba(11,10,20,.5) 42%,rgba(11,10,20,0) 70%),linear-gradient(180deg,transparent 55%,var(--bg) 100%)}
+.hero .cap{position:relative;z-index:1;max-width:1080px;width:100%;margin:0 auto;padding:0 22px 40px}
+.hero .icon{width:84px;height:84px;border-radius:20px;box-shadow:0 0 0 1px rgba(217,180,106,.6),0 8px 30px rgba(0,0,0,.6)}
+.hero h1{font-size:40px;margin:14px 0 4px;letter-spacing:.2em;color:#f6ecd6;text-shadow:0 0 24px rgba(217,180,106,.35),0 2px 12px rgba(0,0,0,.8)}
+.hero h1 small{display:block;font-size:15px;letter-spacing:.3em;color:#d9b46a;margin-top:2px}
+.hero p{color:#ddd4ea;margin:6px 0 0;max-width:460px;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.sect{max-width:1080px;margin:26px auto 0;padding:0 18px;color:var(--gold);font-size:12.5px;letter-spacing:.2em;font-weight:700}
+.cards{max-width:1080px;margin:10px auto 8px;padding:0 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cards.l4{grid-template-columns:repeat(4,1fr);margin-bottom:34px}
+.cards a{display:block;padding:20px 22px 18px;color:var(--ink);transition:transform .15s,border-color .15s}
+.cards a:hover{text-decoration:none;border-color:rgba(217,180,106,.7);transform:translateY(-2px)}
+.cards a.on{border-color:rgba(217,180,106,.7)}
+.cards b{display:block;font-size:18px;margin-bottom:4px;font-weight:700}.cards span{color:var(--muted);font-size:14px;line-height:1.6;display:block}
+.cards .l4 b{font-size:16px}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}.toc{position:static;max-height:none}main{padding:22px 18px 24px}.brand{order:1}#theme{order:2;margin-left:auto}.nav{margin-left:0;order:3;width:100%}.langs{order:4;width:100%}
+ .cards{grid-template-columns:1fr}.cards.l4{grid-template-columns:1fr 1fr}.band{height:150px}.band h1{font-size:22px}
+ .hero{min-height:560px}.hero::after{background:linear-gradient(180deg,rgba(11,10,20,.05) 0%,rgba(11,10,20,.25) 45%,rgba(11,10,20,.85) 78%,var(--bg) 100%)}.hero h1{font-size:32px}.hero picture img{object-position:50% 0%}}
+@media (max-width:420px){body{font-size:16px}.nav a{padding:5px 10px;font-size:13.5px}.brand{font-size:15px}}
+</style><script>document.addEventListener('DOMContentLoaded',function(){var t=document.querySelector('.toc');if(t&&window.matchMedia('(max-width:820px)').matches)t.removeAttribute('open');var b=document.getElementById('theme');if(b)b.onclick=function(){var d=document.documentElement,l=d.getAttribute('data-theme')!=='light';if(l)d.setAttribute('data-theme','light');else d.removeAttribute('data-theme');try{localStorage.setItem('idiem-theme',l?'light':'dark')}catch(e){}};});</script></head><body><header class="top"><div class="in"><a class="brand" href="index_ja.html"><img src="icon.png" alt="">IDIEM</a><nav class="nav"><a href="privacy_ja.html" class="">プライバシー</a><a href="terms_ja.html" class="on">利用規約</a><a href="support_ja.html" class="">サポート</a></nav><nav class="langs" aria-label="Language"><a href="terms.html" hreflang="ko" lang="ko" class="">한국어</a><a href="terms_en.html" hreflang="en" lang="en" class="">English</a><a href="terms_ja.html" hreflang="ja" lang="ja" class="on">日本語</a><a href="terms_zh_TW.html" hreflang="zh-Hant-TW" lang="zh-Hant-TW" class="">繁體中文</a></nav><button id="theme" type="button" aria-label="ライト/ダーク" title="ライト/ダーク">◐</button></div></header><div class="band"><img src="img/band_gate.webp" alt="" style="object-position:50% 55%" decoding="async"><div class="cap"><h1>IDIEM 利用規約</h1><div class="meta">最終更新 2026-12-03</div></div></div><div class="wrap"><details class="toc orn" open><summary>目次</summary><a href="#s3">第1条（目的）</a><a href="#s5">第2条（用語）</a><a href="#s14">第3条（規約の掲示、効力、変更）</a><a href="#s21">第4条（アカウントと記録番号）</a><a href="#s28">第5条（サービスの提供と変更）</a><a href="#s34">第6条（お客さまの義務）</a><a href="#s43">第7条（利用制限）</a><a href="#s49">第8条（有料アイテム）</a><a href="#s62">第9条（購入の復元と機種変更）</a><a href="#s68">第10条（無料報酬と日付の基準）</a><a href="#s75">第11条（ハードの挑戦回数）</a><a href="#s82">第12条（ランキングと週間順位報酬）</a><a href="#s91">第13条（ランダム型アイテム）</a><a href="#s100">第14条（申込みの撤回と返金）</a><a href="#s109">第15条（未成年者の決済）</a><a href="#s111">第16条（サービスの停止と終了）</a><a href="#s117">第17条（損害賠償と責任の制限）</a><a href="#s123">第18条（紛争の解決と準拠法）</a><a href="#s129">附則</a><a href="#s131">事業者情報</a></details><main class="orn ">
+<p>施行日：2026年12月10日 · <a href="terms.html">한국어</a> · <a href="terms_en.html">English</a> · <a href="terms_zh_TW.html">繁體中文</a></p>
+<p>この翻訳は便宜のためのもので、内容に相違がある場合は韓国語版が優先します。</p>
+<h2 id="s3">第1条（目的）</h2>
+<p>本規約は、Dandokhaengdong（단독행동、以下「当社」）が提供する「IDIEM」（以下「本アプリ」）および関連するオンラインサービスの利用について、当社とお客さまの権利、義務、責任を定めるものです。</p>
+<h2 id="s5">第2条（用語）</h2>
+<ul>
+<li>「アカウント」とは、本アプリを初めて起動したときに自動的に作成される匿名アカウントをいいます。</li>
+<li>「記録番号」とは、アカウントを識別する8桁の番号で、アプリの設定の「記録の保管」に表示されます。</li>
+<li>「結晶」とは、召喚、ショップなどに使う本アプリ内の仮想通貨です。決済で購入した「有料結晶」と、依頼・報酬などで獲得する「無料結晶」の使用価値は同じです。</li>
+<li>「素材」とは、育成に使う本アプリ内の仮想アイテムで、記録の欠片、強化石、精製強化石、宝石の欠片、共鳴石、外見の欠片、降格防止券、破壊防止券、修復石、宝石保護券、蘇生の護符、外見召喚券、強化召喚券などをいいます。</li>
+<li>「ランダム型アイテム」とは、結晶、召喚券または素材を使用し、公開された提供割合に従って結果が決まる外見召喚、強化召喚、武器強化、宝石合成をいいます。</li>
+<li>「ハード」とは、ストーリーなしですぐに戦闘し、スコアがランキングに記録される挑戦方式（スコアチャレンジ）をいいます。</li>
+</ul>
+<h2 id="s14">第3条（規約の掲示、効力、変更）</h2>
+<ul>
+<li>当社は本規約を本アプリとこのウェブページに掲示します。本アプリの使用許諾にはAppleの<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">標準使用許諾契約（EULA）</a>が適用され、本規約はこれを補足します。</li>
+<li>当社は関係法令に違反しない範囲で本規約を変更することがあり、施行の7日前（お客さまに不利な変更は30日前）から、アプリのアップデートまたはウェブページで変更内容と施行日をお知らせします。</li>
+<li>お客さまが変更後の規約に同意しない場合は、利用をやめ、アカウントの削除を求めることができます。</li>
+<li>本規約は韓国語版が正本であり、他の言語版は理解を助けるための翻訳です。</li>
+</ul>
+<h2 id="s21">第4条（アカウントと記録番号）</h2>
+<ul>
+<li>個別の会員登録やログインはありません。本アプリを初めて起動してオンライン機能を使うと、ランダムな番号による匿名アカウントが自動的に作成され、氏名、メールアドレス、電話番号はお預かりしません。</li>
+<li>匿名アカウントは、その端末の本アプリに結び付いています。本アプリを削除したり端末を変えたりすると新しい匿名アカウントが作成されることがあり、以前のアカウントの記録は、記録番号で当社にお問い合わせいただくことで探せます。</li>
+<li>お客さまは、記録番号をメールでお送りいただくことで、サーバーに保管されたアカウント、順位、成長記録、進行状況のバックアップの削除を求めることができます。削除した記録は元に戻せません。決済の記録は法令に基づき5年間保管します（プライバシーポリシーをご参照ください）。</li>
+<li>端末とApple Accountの管理責任はお客さまにあります。記録番号を他人に知らせると、その人が当社に記録の確認を求めることができてしまうため、お問い合わせの際にのみ使用してください。</li>
+</ul>
+<h2 id="s28">第5条（サービスの提供と変更）</h2>
+<ul>
+<li>ストーリーと戦闘は端末内で進行し、インターネットに接続しなくても遊べます。ランキング、週間順位報酬、サーバーでの記録の保管、決済にはインターネット接続が必要です。</li>
+<li>当社は本アプリをアップデートし、内容、バランス、報酬を変更することがあります。すでに付与した有料アイテムの内容をお客さまに不利に変更する場合は、事前にお知らせし、関係法令に従って対応します。</li>
+<li>サーバーのメンテナンス、障害、通信事業者・Apple・Supabase・Googleなどの外部サービスの問題により、オンライン機能が一時的に停止することがあります。</li>
+</ul>
+<h2 id="s34">第6条（お客さまの義務）</h2>
+<p>お客さまは、次の行為をしてはなりません。</p>
+<ul>
+<li>セーブデータ、通信、決済、端末の時刻を操作し、または改変されたアプリ・外部プログラムを使用して、通貨、報酬、スコアを得る行為</li>
+<li>エラーやバグであることを知りながら繰り返し利用する行為（発見した場合はサポートまでお知らせください）</li>
+<li>他人のアカウントや決済手段を使用する行為、不正な方法で返金を受ける行為</li>
+<li>暴言、差別、他人へのなりすまし、個人情報、広告を含むランキング名を使用する行為</li>
+<li>本アプリをリバースエンジニアリング、改変、複製して配布し、またはサーバーに異常なリクエストを送る行為</li>
+</ul>
+<h2 id="s43">第7条（利用制限）</h2>
+<ul>
+<li>当社は、第6条に違反した記録をランキングと週間報酬から除外し、不正に得た通貨・報酬を回収し、または違反の程度に応じてオンライン機能の利用を制限することがあります。</li>
+<li>セーブファイルの改ざんが確認された場合、その端末のスコアはランキングに登録されません。お客さまご自身のゲームの進行には影響しません。</li>
+<li>当社は利用を制限する際に理由をお知らせし、お客さまはサポートに異議を申し立てることができます。当社の誤りであると判明した場合は、遅滞なく元に戻します。</li>
+</ul>
+<h2 id="s49">第8条（有料アイテム）</h2>
+<ul>
+<li>有料アイテムはApple App Storeを通じて販売し、決済はAppleが取り扱います。価格はアプリのショップとApp Storeに表示された金額（税込）で、国・通貨によって異なることがあります。大韓民国での価格は次のとおりです。</li>
+</ul>
+<div class="tbl"><table><tr><th>商品</th><th>価格</th><th>内容</th><th>種類</th></tr><tr><td class=n>結晶60</td><td class=n>₩1,200</td><td>結晶60・初回購入時に結晶60を追加</td><td class=n>消耗型</td></tr><tr><td class=n>結晶300 + 30</td><td class=n>₩5,900</td><td>結晶330・初回購入時に結晶300を追加</td><td class=n>消耗型</td></tr><tr><td class=n>結晶980 + 120</td><td class=n>₩19,000</td><td>結晶1,100・初回購入時に結晶980を追加</td><td class=n>消耗型</td></tr><tr><td class=n>結晶1,980 + 300</td><td class=n>₩37,000</td><td>結晶2,280・初回購入時に結晶1,980を追加</td><td class=n>消耗型</td></tr><tr><td class=n>結晶3,280 + 600</td><td class=n>₩65,000</td><td>結晶3,880・初回購入時に結晶3,280を追加</td><td class=n>消耗型</td></tr><tr><td>結晶6,480 + 1,600</td><td class=n>₩119,000</td><td>結晶8,080・初回購入時に結晶6,480を追加</td><td class=n>消耗型</td></tr><tr><td class=n>マンスリーパス · 30日</td><td class=n>₩5,900</td><td>購入時に即時 結晶300、30日間1日1回 結晶90</td><td class=n>期間型（自動更新なし）</td></tr><tr><td class=n>成長パック（1回限り）</td><td class=n>₩4,400</td><td>精製強化石10・降格防止券3・結晶300</td><td class=n>1アカウントにつき1回</td></tr><tr><td class=n>強化パック</td><td class=n>₩9,900</td><td>精製強化石15・破壊防止券3・修復石1</td><td class=n>消耗型</td></tr><tr><td class=n>記録保管者の印章</td><td class=n>₩5,900</td><td>広告を永久に削除（ハードの追加挑戦も広告なし）・購入時に即時 結晶300</td><td class=n>非消耗型</td></tr></table></div>
+<ul>
+<li>初回購入の追加（「初回2倍」）：結晶の各商品は、商品ごとに最初の1回の購入時に、ボーナスを除いた基本の結晶と同じ数をもう一度お渡しします（表の「初回購入時に追加」）。追加の結晶は通常の結晶と同じです。初回購入かどうかは、その端末の進行記録（iCloud・サーバーのバックアップから復元した進行を含む）で判断します。</li>
+<li>マンスリーパス：購入時に即時 結晶300をお渡しし、購入時点から30日間（720時間）、端末の日付基準で1日1回、本アプリの最初の画面に入ったときに結晶90を自動でお渡しします。本アプリを開かなかった日の結晶は繰り越されません。自動では更新されず、期間中に再度購入すると残り期間に30日が加算されます。</li>
+<li>成長パックは、1アカウントにつき1回のみ購入できます。</li>
+<li>記録保管者の印章は1回限り購入する非消耗型アイテムで、広告を永久に削除する権利と、購入時に即時 結晶300をお渡しします。</li>
+<li>有料結晶と素材に有効期限はありません。本アプリ内の通貨とアイテムは、換金したり、他のお客さまに譲渡したりすることはできません。</li>
+<li>商品の構成や価格が変わる場合は、アプリのアップデートとショップ画面でお知らせし、すでに購入した商品にはさかのぼって適用しません。</li>
+</ul>
+<h2 id="s62">第9条（購入の復元と機種変更）</h2>
+<ul>
+<li>アプリの設定の「購入を復元」で復元されるのは、記録保管者の印章の広告削除の権利のみです。印章に含まれていた結晶300は購入時に1回だけお渡しし、復元によって再度お渡しすることはありません。</li>
+<li>結晶の商品、マンスリーパス、成長パック、強化パックは消耗型・期間型のアイテムのため、Appleの購入の復元の対象ではありません。これらの商品で受け取った通貨と進行状況は、お客さまご自身のiCloudに保存された進行、またはサーバーの進行状況のバックアップから戻ります。</li>
+<li>iCloudを使っていない状態で本アプリを削除したり端末を紛失したりした場合、お客さまが記録番号をお知らせいただければ、当社はサーバーの進行状況のバックアップと成長記録で復旧をお手伝いできます。記録番号を確認できない場合は、復旧が難しいことがあります。</li>
+</ul>
+<h2 id="s68">第10条（無料報酬と日付の基準）</h2>
+<ul>
+<li>依頼、初回クリア、勝利、週間順位などで、結晶と素材を無料でお渡しします。報酬の内容はアプリの画面に表示されます。</li>
+<li>勝利報酬は1日6回までは全額で、それ以降は30%をお渡しします（熟練段階の上昇・初回クリアの報酬は減りません）。</li>
+<li>今日の依頼、ハードの無料挑戦、強化召喚の無料1回、マンスリーパスの毎日の結晶は、端末の日付（現地時刻の0時）を基準に切り替わり、今週の依頼は月曜0時（端末の現地時刻）に新しく始まります。週間順位は韓国時間の月曜0時に締め切ります。</li>
+<li>端末の日付や時刻を操作して報酬を多く受け取ることは、第6条の禁止行為です。</li>
+</ul>
+<h2 id="s75">第11条（ハードの挑戦回数）</h2>
+<ul>
+<li>ハードは1日（端末の日付基準）3回無料で挑戦できます。</li>
+<li>無料の挑戦を使い切った後は、リワード広告を最後まで見るたびに1回追加で挑戦でき、1日の回数制限はありません。広告を最後まで見なかった場合、追加の挑戦は付与されません。広告を読み込めない場合（ネットワークの問題、広告の在庫切れなど）は、広告なしですぐに1回追加されます。</li>
+<li>記録保管者の印章をお持ちのお客さまは、広告なしですぐに追加の挑戦ができます。</li>
+<li>受け取った追加の挑戦回数は、日付が変わると消えます。</li>
+</ul>
+<h2 id="s82">第12条（ランキングと週間順位報酬）</h2>
+<ul>
+<li>ハードで勝利すると、スコアが章ごとのランキング（全期間・今週）に記録されます。ランキングはキャラクターを区別せず、各記録には使用したキャラクターが表示されます。</li>
+<li>ランキング名には2～12文字のハングル、英字、数字、アンダースコア（_）のみ使用でき、他のお客さまと重複することはできません（大文字・小文字は区別しません）。不適切な名前は、当社が変更し、または使用できないようにすることがあります。</li>
+<li>サーバーはスコアの上限、最低プレイ時間、送信間隔（20秒）などを検証し、基準に合わない記録は受け付けません。</li>
+<li>週間順位は韓国時間の月曜0時に締め切ります。先週記録した章のうち最も順位の高い章ひとつで精算し、1人1週につき1回報酬をお渡しします。報酬の区分と称号は、サポートページとアプリのランキング画面に表示されます。</li>
+<li>週間報酬は、締め切りの翌週（韓国時間の月曜0時から日曜24時まで）にアプリを起動すると自動的に付与されます。その週を過ぎると、過去の報酬は受け取れません。</li>
+<li>不正な記録が確認された場合は、順位と報酬を取り消し、付与した報酬を回収することがあります。</li>
+</ul>
+<h2 id="s91">第13条（ランダム型アイテム）</h2>
+<ul>
+<li>外見召喚、強化召喚、武器強化、宝石合成はランダム型アイテムです。当社は大韓民国「ゲーム産業振興に関する法律」（게임산업진흥에 관한 법률）に基づき、種類別・レアリティ別・項目別の提供割合、確定獲得（天井）の条件、強化段階ごとの成功・維持・下落・破壊の確率と保護のルールを、利用前にアプリの「確率情報」・強化画面とサポートページに表示します。画面に表示される確率と実際の判定に使う確率は同じです。</li>
+<li>外見召喚は、レジェンドが出ない場合、80回目の召喚でレジェンドが確定します。すでに所持している外見が出た場合は外見の欠片に変わり、外見の欠片は絆の贈り物に使ったり、お好きな外見と交換したりできます（交換に必要な欠片の数はサポートページとアプリに表示）。外見には能力値がありません。</li>
+<li>強化召喚は1日1回無料で、天井はありません。</li>
+<li>武器強化（+0～+25）の結果は、成功、維持、下落、破壊のいずれかです。降格防止券は+15まで、破壊防止（破壊防止券1枚または素材2倍）は+16～+20への強化に使用でき、+21以上への強化にはいかなる保護も使用できません。匠の気は+15までの強化で失敗すると貯まり、100%になると次の強化が確定で成功します。破壊された武器は、修復石1個と記録の欠片20,000で+15に修復します。</li>
+<li>当社は確率を変更する場合、アプリのアップデート前に告知し、表示内容もあわせて変更します。</li>
+<li>各挑戦での素材の使用、結果、表示された確率はサーバーに記録されます。アプリの終了、通信エラーなどにより結果が正しく反映されなかった場合、当社はこの記録を確認して復旧します。</li>
+</ul>
+<h2 id="s100">第14条（申込みの撤回と返金）</h2>
+<ul>
+<li>お客さまは、有料アイテムを購入した日から7日以内に申込みの撤回（청약철회）をすることができます。</li>
+<li>ただし、大韓民国「電子商取引等における消費者保護に関する法律」（전자상거래 등에서의 소비자보호에 관한 법률）第17条第2項により、次の場合には申込みの撤回が制限されることがあります：購入で受け取った結晶や素材を一部でも使用した場合、マンスリーパスの毎日の結晶を一度でも受け取った場合、記録保管者の印章の結晶を使用した場合。未使用の部分を分けられる商品は、その部分について申込みの撤回をすることができます。当社は、これらの制限事項を購入画面と本規約に表示します。</li>
+<li>代金はAppleが受け取るため、返金はAppleを通じてお申し込みください（<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>）。返金はAppleの返金ポリシーに基づきAppleが判断します。Appleの手続きで解決しない場合は当社にお問い合わせください。当社は関係法令に従って協力します。</li>
+<li>返金が行われた場合、当社は関係法令に従い、その決済で付与した通貨とアイテムを回収することがあります。</li>
+<li>商品が表示・広告の内容と異なる場合や、契約の内容と異なって提供された場合は、受け取った日から3か月以内、その事実を知った日から30日以内に申込みの撤回をすることができます。</li>
+<li>本条は、法令やAppleのポリシーに基づくお客さまの返金の権利を制限するものではありません。</li>
+</ul>
+<h2 id="s109">第15条（未成年者の決済）</h2>
+<p>未成年の方は、保護者の同意を得てからご購入ください。未成年者が法定代理人の同意なく決済した場合、未成年者本人または法定代理人は、大韓民国「民法」（민법）に基づき決済を取り消すことができます。ただし、未成年者が詐術を用いて成年者である、または同意を得ていると信じさせた場合や、法定代理人が使用を許可した財産の範囲内で決済した場合は、取り消しが制限されることがあります。保護者は、iPhoneのスクリーンタイムと「承認と購入のリクエスト」機能で、お子さまの決済を管理できます。</p>
+<h2 id="s111">第16条（サービスの停止と終了）</h2>
+<ul>
+<li>当社がサービスを終了する場合は、終了日の30日前までに本アプリとウェブページでお知らせします。</li>
+<li>終了時点で使用していない有料結晶と期間が残っているマンスリーパスについては、関係法令と大韓民国「コンテンツ利用者保護指針」（콘텐츠이용자보호지침）に従い返金方法をご案内します。有料結晶と無料結晶が両方ある場合は、無料結晶を先に使用したものとみなして残りの有料結晶を計算します。</li>
+<li>サービス終了後も、端末内のストーリーと戦闘は、本アプリが端末に残っている間は続けられますが、オンライン機能と決済は使用できません。</li>
+</ul>
+<h2 id="s117">第17条（損害賠償と責任の制限）</h2>
+<ul>
+<li>当社は、故意または過失によりお客さまに損害を与えた場合、関係法令に従い賠償します。</li>
+<li>当社は、天災地変、外部サービス（Apple、Supabase、Google、通信事業者）の障害など、当社が管理できない事由により生じた損害について責任を負いません。ただし、当社に故意または重大な過失がある場合はこの限りではありません。</li>
+<li>お客さまがiCloudとサーバーのバックアップをいずれも使用していなかった場合や、削除をご依頼いただいた後に失われたデータは、当社が復旧することはできません。</li>
+</ul>
+<h2 id="s123">第18条（紛争の解決と準拠法）</h2>
+<ul>
+<li>お客さまはお問い合わせのメールまたは電話で苦情を申し立てることができ、当社は遅滞なく回答します。</li>
+<li>紛争については、大韓民国のコンテンツ紛争調停委員会（콘텐츠분쟁조정위원회、www.kcdrc.kr）または韓国消費者院（한국소비자원、1372）に調停を申し立てることができます。</li>
+<li>本規約には大韓民国の法律が適用され、訴訟は大韓民国「民事訴訟法」（민사소송법）に基づく管轄裁判所で行います。ただし、お客さまの居住国に消費者保護に関する強行法規がある場合は、その規定が適用されます。</li>
+</ul>
+<h2 id="s129">附則</h2>
+<p>本規約は2026年12月10日から施行します。</p>
+<h2 id="s131">事業者情報</h2>
+<ul>
+<li>商号：Dandokhaengdong（단독행동）／代表者：Sungcheol Kim（김성철）</li>
+<li>事業者登録番号：504-63-04314</li>
+<li>通信販売業申告番号：第2026-ソウル江西-2911号（江西区庁長、申告日 2026-10-15）</li>
+<li>所在地：大韓民国ソウル特別市江西区陽川路57キル9-19 東洋トラベルスカイオフィステル（加陽洞）</li>
+<li>メール：sungcheol1998@gmail.com</li>
+<li>電話（中継番号）：+82 50-6825-8576</li>
+</ul></main></div><div class="foot"><div class="rule"></div>© 2026 IDIEM · Dandokhaengdong（단독행동） · <a href="support_ja.html">お問い合わせ</a></div></body></html>
